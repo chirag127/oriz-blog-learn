@@ -12,6 +12,14 @@ The learn hub covers learning, science and culture: exams, study skills, English
 - [Site](site.md): Next.js static export, build-time MDX, URLs, checks, deploy and gotchas.
 - [Decisions](decisions.md): content layout, frontmatter fields, MDX components, migration choices and what is still open.
 
+## Where this repo lives (2026-12-11)
+
+- Repository `chirag127/oriz-blog-learn`. It is a Git submodule of the blog umbrella `chirag127/oriz-guides` at `hubs/oriz-blog-learn/`. The umbrella is itself inside the top umbrella `chirag127/oriz` (at `guides/`).
+- Local path: `C:/ws/repos/own/public/oriz-guides/hubs/oriz-blog-learn`. The old path `repos/own/public/oriz-blog-learn` is gone.
+- `README.md` and `AGENTS.md` at the repo root give the same location and the agent rules.
+- The repo has no relative paths to sibling repos. Kit packages come from the tarballs in `vendor/`.
+- Shared blog rules, taxonomy and cross-hub checks live in the umbrella's `okf/`. Commit and push here first, then bump the pointer in the umbrella.
+
 ## Layout
 
 - `content/<category>/<subcategory>/<slug>.mdx`: one post per file. Post URLs are flat, `/blog/<slug>/`, from the frontmatter `slug`.
