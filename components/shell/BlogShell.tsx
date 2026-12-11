@@ -60,8 +60,7 @@ export function BlogShell({ nav, footer, brandIcon, children }: BlogShellProps) 
           search={{
             bundlePath: `${BASE_PATH}/pagefind/`,
             placeholder: 'Search learn guides...',
-            // Short on purpose: the md:w-56 header button wraps longer labels onto two lines.
-            label: 'Search guides',
+            label: 'Search learn guides',
             onNavigate: onSearchNavigate,
           }}
           sidebarFooter={
