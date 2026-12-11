@@ -5,7 +5,7 @@ Learning, science and culture guides at `oriz.in/blog/learn/`. Read `okf/index.m
 ## Where this repo lives
 
 - Repository `chirag127/oriz-blog-learn`, a submodule of the blog umbrella `chirag127/oriz-guides` at `hubs/oriz-blog-learn/`.
-- The umbrella is inside the top umbrella `chirag127/oriz` (at `guides/`).
+- The umbrella is inside the top umbrella `chirag127/oriz-root` (at `guides/`).
 - Shared blog rules and taxonomy live in the umbrella's `okf/`. Commit and push here first, then bump the pointer in the umbrella.
 
 ## Stack

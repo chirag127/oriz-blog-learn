@@ -5,7 +5,7 @@ Learning, science and culture blog hub at `https://oriz.in/blog/learn/`: exams, 
 ## Where this repo lives
 
 - This repo is a submodule of the blog umbrella [`chirag127/oriz-guides`](https://github.com/chirag127/oriz-guides) at `hubs/oriz-blog-learn/`.
-- The umbrella is inside the top umbrella `chirag127/oriz` (at `guides/`).
+- The umbrella is inside the top umbrella `chirag127/oriz-root` (at `guides/`).
 - The hub builds on its own. Kit packages come from the tarballs in `vendor/`.
 
 ## Commands
